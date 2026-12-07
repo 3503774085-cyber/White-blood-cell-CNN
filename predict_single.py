@@ -75,7 +75,7 @@ def predict_image(img_path, cfg_path, weight_path):
 if __name__ == "__main__":
     if len(sys.argv) < 4:
         print("Usage:")
-        print(r'python predict_single.py configs/config.yaml outputs/best_model.pt "C:\Users\29679\Pictures\test_blood.jpg"')
+        print(r'python predict_single.py configs/config.yaml outputs/best_model.pt "test_blood.jpg"')
         sys.exit()
     cfg = sys.argv[1]
     weight = sys.argv[2]
