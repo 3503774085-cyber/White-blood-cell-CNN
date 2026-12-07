@@ -1,4 +1,4 @@
-# Blood Cell Classification using CNN
+# White Blood Cell Classification using CNN
 
 
 ## Project Overview
