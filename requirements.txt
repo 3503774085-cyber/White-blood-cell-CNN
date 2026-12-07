@@ -1,0 +1,9 @@
+torch
+torchvision
+matplotlib
+seaborn
+numpy
+scikit-learn
+pyyaml
+tqdm
+pillow
