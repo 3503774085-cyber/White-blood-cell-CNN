@@ -61,7 +61,7 @@ def main(cfg_path, weight_path):
         logf.write(report)
         logf.write("\nConfusion Matrix:\n")
         logf.write(str(cm))
-    print("✅ Log saved to outputs/result_log.txt")
+    print(" Log saved to outputs/result_log.txt")
 
 
     plt.figure(figsize=(6,6))
