@@ -69,7 +69,7 @@ def main(cfg_path):
         if train_acc > best_acc:
             best_acc = train_acc
             torch.save(model.state_dict(), save_file)
-            print(f"\n✅ Saved best model, acc={best_acc:.4f}")
+            print(f"\n Saved best model, acc={best_acc:.4f}")
 
     print("\nTraining finished! Best acc:", best_acc)
 
@@ -84,7 +84,7 @@ def main(cfg_path):
     plt.tight_layout()
     plt.savefig("outputs/training_curve.png", dpi=300)
     plt.close()
-    print("📈 Training curve saved: outputs/training_curve.png")
+    print(" Training curve saved: outputs/training_curve.png")
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
