@@ -1,4 +1,4 @@
-# White Blood Cell Classification using CNN
+## White Blood Cell Classification using CNN
 
 
 ## Project Overview
@@ -8,4 +8,3 @@ This project builds a convolutional neural network (CNN) to classify four types 
 - **Test set**: labelled images for formal evaluation
 - **Simple-test set**: unlabelled flat images for demonstration prediction
 
-## Repository Content
