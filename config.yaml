@@ -1,0 +1,19 @@
+data:
+  train_root: "data/bloodcell/train"
+  test_root: "data/bloodcell/test"
+  simple_root: "data/bloodcell/simple_test"
+  img_size: 224
+  batch_size: 16
+  num_workers: 2
+
+train:
+  epochs: 15
+  lr: 0.001
+  weight_decay: 0.0005
+  save_path: "outputs/best_model.pt"
+
+classes:
+  - "EOSINOPHIL"
+  - "LYMPHOCYTE"
+  - "MONOCYTE"
+  - "NEUTROPHIL"
